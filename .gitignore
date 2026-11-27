@@ -1,0 +1,30 @@
+# Dependências e saídas de build, caso ferramentas sejam adicionadas depois
+node_modules/
+dist/
+build/
+coverage/
+
+# Configuração local e dados sensíveis
+.env
+.env.*
+!.env.example
+
+# Arquivos locais do Firebase e logs de depuração
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+
+# Configurações locais de editores
+.vscode/
+.idea/
+
+# Arquivos gerados pelo sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
